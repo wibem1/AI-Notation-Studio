@@ -1,5 +1,11 @@
 # Projektstand – AI Notation Studio
 
+## Sieben auf einen Streich: illustrierte Märchenbuch-Ausgabe (01.12.2026)
+
+- Sechs illustrierte A4-Seiten mit Szenenbeginn in Takt 1, 13, 21, 29, 33 und 41. Die Fliegen bleiben Teil der Schneiderstube. Riesen, Einhorn und Wildschwein haben jeweils ein eigenes Motiv. Die Kapelle ist Teil der Wildschweinszene. Jede Seite enthält eine weich auslaufende Illustration links, editierbare Edwin-Texte rechts und Klaviernotation in voller Breite.
+- Sechs RGBA-PNG-Montagen über MD4 und Manifest eingebettet. Zwei Originaltextpositionen in Takt 8 und 12 an den Satzspiegel angepasst, zwei Crescendo-Keil-Endpunkte vor den Dynamikzeichen in Takt 36 grafisch abgesetzt. Nativer Export mit MuseScore Studio 4.7.6. Alle sechs Seiten gerendert und visuell geprüft.
+- Kanonischer XML-Vergleich nach Rücknahme der reinen Layoutänderungen identisch. 48 Takte, 1.028 Noten, 715 Akkorde, 22 Pausen, 496 Artikulationen und 39 Dynamikzeichen. Native MIDI-Exporte bytegleich. Die sechs Einzelbilder, MSCZ und PDF stehen dem Nutzer separat zur Verfügung.
+
 ## Der gestiefelte Kater: illustrierte Märchenbuch-Ausgabe (01.12.2026)
 
 - Fünf Szenen beginnen auf je einer A4-Seite in Takt 1, 17, 25, 33 und 41. Die Maus-Episode (Takte 29–30) gehört zur Szene im Zaubererschloss. Jede Seite enthält eine linksstehende Illustration mit weichem Rand, editierbare Szenentexte in Edwin rechts und Klaviernotation in voller Breite darunter.
