@@ -1,5 +1,10 @@
 # Projektstand – AI Notation Studio
 
+## Die Bremer Stadtmusikanten: illustrierte Märchenbuch-Ausgabe (02.12.2026)
+
+- Sechs illustrierte A4-Seiten mit Szenenbeginn in Takt 1, 9, 17, 25, 33 und 41. Esel, Jagdhund, Katze, Hahn, Räuberhaus und Schluss am Herd erhielten eigene Motive. Je Seite links ein weich auslaufendes Aquarell und rechts editierbare Szenentexte. Darunter stehen zwei Klaviersysteme in voller Breite.
+- Sechs RGBA-PNG-Montagen über MD4 und Manifest eingebettet. Alle Seiten mit MuseScore Studio 4.7.6 nativ exportiert, gerendert und visuell geprüft. Nach Entfernung der sechs Szenenrahmen und fünf Seitenumbrüche stimmt das kanonische MSCX mit dem Original überein. 48 Takte, 490 Noten, 434 Akkorde, 37 Pausen, 200 Artikulationen und 24 Dynamikzeichen. Die nativen MIDI-Exporte sind bytegleich.
+
 ## Sieben auf einen Streich: illustrierte Märchenbuch-Ausgabe (01.12.2026)
 
 - Sechs illustrierte A4-Seiten mit Szenenbeginn in Takt 1, 13, 21, 29, 33 und 41. Die Fliegen bleiben Teil der Schneiderstube. Riesen, Einhorn und Wildschwein haben jeweils ein eigenes Motiv. Die Kapelle ist Teil der Wildschweinszene. Jede Seite enthält eine weich auslaufende Illustration links, editierbare Edwin-Texte rechts und Klaviernotation in voller Breite.
