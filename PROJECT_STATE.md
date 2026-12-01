@@ -1,5 +1,10 @@
 # Projektstand – AI Notation Studio
 
+## Native PDF-Prüfung als Ausweichweg (01.12.2026)
+
+- Der AppImage-/GitHub-Actions-Prüfweg wurde in ILLUSTRATED-SCORES-WORKFLOW.md und AGENTS.md verbindlich ergänzt. Der vorhandene experimentelle Workflow belegt die grundsätzliche native Bilddarstellung, nicht die konkrete Dornröschen-Partitur. Deren PDF-Sichtprüfung bleibt offen, solange kein sicherer Binärtransfer und nativer Export bestätigt sind. Reine Dokumentation, keine App-Änderung oder Release.
+
+
 ## MSCX-Ausdruckszeichen: Fehler dokumentiert und behoben (15.11.2026)
 
 - Auf Nutzerwunsch wurde [MUSESCORE-MSCX-EDITING.md](MUSESCORE-MSCX-EDITING.md) als allgemeine Anleitung für manuelle MuseScore-Partituränderungen ergänzt; `AGENTS.md` verweist künftig bei jeder MSCZ-Bearbeitung darauf.
