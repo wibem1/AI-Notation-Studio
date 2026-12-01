@@ -1,5 +1,11 @@
 # Projektstand – AI Notation Studio
 
+## Der gestiefelte Kater: illustrierte Märchenbuch-Ausgabe (01.12.2026)
+
+- Fünf Szenen beginnen auf je einer A4-Seite in Takt 1, 17, 25, 33 und 41. Die Maus-Episode (Takte 29–30) gehört zur Szene im Zaubererschloss. Jede Seite enthält eine linksstehende Illustration mit weichem Rand, editierbare Szenentexte in Edwin rechts und Klaviernotation in voller Breite darunter.
+- Fünf RGBA-PNG-Montagen mit 1600 × 650 Pixeln per MD4 in der MSCZ eingebettet. Für die erste, längere Szene wurden Satzgröße und Rahmenabstände so angepasst, dass ihre vier Systeme auf einer Seite stehen. Drei Crescendo-Keile wurden grafisch vom jeweiligen Dynamikzeichen abgesetzt (Takte 4 und 47, nur `Segment/off2`). PDF nativ mit MuseScore Studio 4.7.6 exportiert, alle fünf Seiten gerendert und visuell geprüft.
+- Kanonischer XML-Vergleich nach Rücknahme der reinen Layoutänderungen identisch. 48 Takte, 548 Noten, 457 Akkorde, 51 Pausen, 276 Artikulationen, 31 Dynamikzeichen. Native MIDI-Exporte bytegleich. Die Dateien stehen dem Nutzer separat zur Verfügung.
+
 ## Rumpelstilzchen: illustrierte Märchenbuch-Ausgabe (01.12.2026)
 
 - Vier Hauptabschnitte der Originalpartitur (Takt 1, 13, 25, 37) erhielten je eine neue A4-Seite, eine passende linksstehende Illustration mit weichem Rand und einen editierbaren Szenentext in Edwin rechts. Der Notensatz nutzt die volle Breite darunter. Die Entlarvung und der Wutausbruch bleiben Teil der vierten Szene.
