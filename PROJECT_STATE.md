@@ -1,5 +1,11 @@
 # Projektstand – AI Notation Studio
 
+## Dornröschen: nativer Work-Export und Märchenbuch-Layout geprüft (01.12.2026)
+
+- Die korrigierte Benutzerpartitur wurde in der Debian-13-Work-Umgebung mit dem offiziellen Linux-AppImage von MuseScore Studio 4.7.6 nativ als PDF exportiert. Bei fehlendem FUSE genügte die Extraktion zusammen mit `MU_QT_QPA_PLATFORM=offscreen` und `QT_QPA_PLATFORM=offscreen`. [Wiederholbarer Ablauf](ILLUSTRATED-SCORES-WORKFLOW.md#in-chatgpt-work-bestätigt-dornröschen-01122026).
+- Vier A4-Seiten wurden vollständig visuell geprüft. Szenenbeginn in Takt 1, 13, 25 und 37. Die vorhandenen weich auslaufenden Bilder wurden links ausgerichtet, rechts stehen editierbare Szenentitel in Edwin. In Takt 24 wurden zwei grafische Keil-Endpunkte von den Dynamikzeichen abgesetzt.
+- 48 Takte je Klavier-Notenzeile, insgesamt 474 Noten, 398 Akkorde, 52 Pausen, 71 Artikulationen und 30 Dynamikzeichen. Kanonischer XML-Vergleich bis auf die gezielten Layoutparameter identisch. Beide nativen MIDI-Exporte bytegleich. Die Partitur und das PDF wurden nicht im Repository abgelegt. Reine Dokumentation ohne App-Änderung oder Release.
+
 ## Native PDF-Prüfung als Ausweichweg (01.12.2026)
 
 - Der AppImage-/GitHub-Actions-Prüfweg wurde in ILLUSTRATED-SCORES-WORKFLOW.md und AGENTS.md verbindlich ergänzt. Der vorhandene experimentelle Workflow belegt die grundsätzliche native Bilddarstellung, nicht die konkrete Dornröschen-Partitur. Deren PDF-Sichtprüfung bleibt offen, solange kein sicherer Binärtransfer und nativer Export bestätigt sind. Reine Dokumentation, keine App-Änderung oder Release.
