@@ -8,3 +8,5 @@
 
 6. Bei jeder konkreten Erstellung oder manuellen Bearbeitung einer MuseScore-Partitur zuerst [MUSESCORE-MSCX-EDITING.md](MUSESCORE-MSCX-EDITING.md) lesen und die dokumentierte MSCX-Struktur sowie native Prüfung beachten.
 7. Bei Aufträgen zu **illustrierten Partituren** zusätzlich [ILLUSTRATED-SCORES-WORKFLOW.md](ILLUSTRATED-SCORES-WORKFLOW.md) vollständig lesen. Für den bestätigten Märchenbuch-Stil: **jede Szene auf neuer Seite; großes Bild mit weichen Rändern links, zurückhaltende typografische Gestaltung rechts und echte Notensysteme in voller Breite darunter**. Die frühere Zentrierung ist nur eine alternative Bildanordnung. Pflicht: Ergebnis als echtes MuseScore-PDF visuell prüfen; die generische Layoutautomatisierung ist noch experimentell.
+
+8. Bei fehlender lokaler MuseScore-Laufzeit den in ILLUSTRATED-SCORES-WORKFLOW.md dokumentierten AppImage-/GitHub-Actions-Ausweichweg prüfen. Ohne konkreten nativen PDF-Export und Sichtkontrolle keine Layoutfreigabe behaupten.
