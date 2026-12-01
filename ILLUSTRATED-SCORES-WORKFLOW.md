@@ -90,7 +90,30 @@ Bei einem neuen Auftrag „Komposition illustrieren“ diese Datei **zuerst zusa
 
 ## Native Prüfung ohne lokale MuseScore-Installation (01.12.2026)
 
-- Fehlende lokale Installation ist kein Grund, die PDF-Sichtprüfung auszulassen. Zuerst vorhandene MuseScore-4-Laufzeit prüfen; sonst offizielles Linux-x86_64-AppImage aus https://github.com/musescore/MuseScore/releases verwenden (bewährte Referenz: v4.7.6). Bei fehlendem FUSE das AppImage extrahieren und AppRun nutzen; headless mit xvfb und QT_QPA_PLATFORM=offscreen.
+- Fehlende lokale Installation ist kein Grund, die PDF-Sichtprüfung auszulassen. Zuerst vorhandene MuseScore-4-Laufzeit prüfen; sonst offizielles Linux-x86_64-AppImage aus https://github.com/musescore/MuseScore/releases verwenden (bewährte Referenz: v4.7.6). Bei fehlendem FUSE das AppImage extrahieren und AppRun nutzen. Für v4.7.6 wurde der Headless-Export mit `MU_QT_QPA_PLATFORM=offscreen` und `QT_QPA_PLATFORM=offscreen` ohne Xvfb bestätigt (siehe unten).
 - Falls die Chat-Umgebung den Download nicht zulässt, GitHub Actions als Ausweichweg nutzen. Referenz: [bestehender nativer Workflow](https://github.com/wibem1/AI-Notation-Studio/blob/experiment/illustrated-mscz-20261113/.github/workflows/illustrated-mscz-feasibility.yml). Ubuntu-Runner, EGL/OpenGL/FUSE/xvfb und poppler-utils installieren; offizielles AppImage laden; die konkrete MSCZ mit MuseScore mittels `-o kontrollfassung.pdf eingabe.mscz` exportieren. Alle PDF-Seiten mit pdftoppm als PNG rendern und PDF, PNGs und Prüfbericht als Actions-Artefakt bereitstellen.
 - Vor Übertragung einer unveröffentlichten Partitur Repository-Sichtbarkeit und geeigneten geschützten Übertragungsweg prüfen. Keine Partitur oder Bilder ungefragt in ein öffentliches Repository einchecken. Wenn kein geeigneter Datei-Upload oder Workflow-Start verfügbar ist, ausdrücklich melden; keine erfolgreiche Prüfung behaupten.
 - Ein erfolgreicher synthetischer Test ersetzt nicht den Export des konkreten Werks. Jede Seite visuell kontrollieren; erst danach Layout freigeben. Keine lokalen Work-Dateien auf dem Benutzer-PC voraussetzen. Keine App-Version ändern, wenn ausschließlich eine Partitur geprüft oder die Anleitung ergänzt wird.
+
+### In ChatGPT Work bestätigt: Dornröschen (01.12.2026)
+
+Das offizielle Linux-x86_64-AppImage aus dem [Release v4.7.6](https://github.com/musescore/MuseScore/releases/tag/v4.7.6) lief in der Debian-13-Work-Umgebung direkt aus dem extrahierten Verzeichnis. Auf dem Benutzer-PC wurde nichts installiert. Die angehängte MSCZ wurde in der Work-Umgebung geöffnet. GitHub diente zur Dokumentation.
+
+1. Das offizielle AppImage `MuseScore-Studio-4.7.6.261022093-x86_64.AppImage` aus den Release-Assets laden. Im Arbeitsverzeichnis ausführbar machen und extrahieren. Dadurch ist kein FUSE-Mount nötig.
+
+   ```bash
+   chmod +x ./MuseScore-Studio-4.7.6.261022093-x86_64.AppImage
+   ./MuseScore-Studio-4.7.6.261022093-x86_64.AppImage --appimage-extract >/dev/null
+   export MU_QT_QPA_PLATFORM=offscreen QT_QPA_PLATFORM=offscreen
+   ./squashfs-root/AppRun --version
+   ./squashfs-root/AppRun -o "$PWD/Kontrollfassung.pdf" "$PWD/Partitur.mscz"
+   pdfinfo Kontrollfassung.pdf
+   pdftoppm -r 120 -png Kontrollfassung.pdf Seite
+   ```
+
+2. `--version` muss 4.7.6 melden, `pdfinfo` muss MuseScore Studio 4.7.6 als Ersteller ausweisen. Die gerenderten Seiten einzeln kontrollieren, auch die unteren Systeme und längere Dynamikkeile. Nach jeder Korrektur neu exportieren.
+3. Musikalischen Inhalt im kanonisierten MSCX nach Entfernen ausschließlich der konkret geänderten Layoutelemente vergleichen. Als zusätzlichen Test beide MSCZ-Dateien mit demselben AppRun je per `-o Dateiname.mid` exportieren und die Dateien mit `cmp` vergleichen. MIDI allein deckt die sichtbaren Angaben nicht vollständig ab.
+
+**Ursache der anfänglichen Startfehler:** `/dev/fuse` war nicht vorhanden. Nach der Extraktion setzte MuseScore 4.7.6 bei leerem `MU_QT_QPA_PLATFORM` die Qt-Plattform intern auf `xcb`. Das übliche `QT_QPA_PLATFORM=offscreen` allein reichte somit nicht. Ein erzwungenes Qt-Offscreen-Argument ließ das GTK-Theme aktiv und scheiterte ohne Display. `MU_QT_QPA_PLATFORM=offscreen` unterbindet die GTK-Theme-Vorgabe. Mit beiden Variablen zusammen gelang der Export ohne Xvfb oder zusätzliche Pakete. Die Plattformwahl steht in [`src/app/main.cpp` für v4.7.6](https://github.com/musescore/MuseScore/blob/v4.7.6/src/app/main.cpp).
+
+**Kontrollfall:** Vier A4-Seiten mit Szenenbeginn in Takt 1, 13, 25 und 37, je drei volle Klaviersysteme. Die vier vorhandenen 1600 × 650 RGBA-Montagen und das Manifest sind bytegleich. Die Illustrationen stehen in 42-Spatien-Rahmen links. Rechts stehen die separat editierbaren Szenentexte in der mitgelieferten Schrift Edwin. In Takt 24 wurden zwei kollidierende Diminuendo-Keile ausschließlich grafisch am Endpunkt gekürzt (`Segment/off2`). Ihre musikalischen Anker und Dynamikwerte blieben erhalten. Der XML-Vergleich außerhalb der vier Szenenrahmen und zwei grafischen Segmentversätze war identisch. Auch die nativen MIDI-Exporte waren bytegleich. Alle vier endgültigen PDF-Seiten wurden visuell geprüft.
