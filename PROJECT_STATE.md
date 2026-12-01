@@ -1,5 +1,11 @@
 # Projektstand – AI Notation Studio
 
+## Rumpelstilzchen: illustrierte Märchenbuch-Ausgabe (01.12.2026)
+
+- Vier Hauptabschnitte der Originalpartitur (Takt 1, 13, 25, 37) erhielten je eine neue A4-Seite, eine passende linksstehende Illustration mit weichem Rand und einen editierbaren Szenentext in Edwin rechts. Der Notensatz nutzt die volle Breite darunter. Die Entlarvung und der Wutausbruch bleiben Teil der vierten Szene.
+- Vier PNG-Montagen mit 1600 × 650 Pixeln per MD4 in der MSCZ eingebettet, Bildpfade und Manifest geprüft. Native PDF-Erzeugung mit MuseScore Studio 4.7.6 über den [bestehenden Work-Ablauf](ILLUSTRATED-SCORES-WORKFLOW.md#in-chatgpt-work-bestätigt-dornröschen-01122026). Alle vier endgültigen Seiten gerendert und visuell kontrolliert.
+- Kanonisches MSCX nach Rücknahme von Szenenrahmen, drei Seitenumbrüchen und Titelrahmenhöhe identisch. 48 Takte, 607 Noten, 492 Akkorde, 20 Pausen, 327 Artikulationen, 39 Dynamikzeichen. Native MIDI-Exporte bytegleich. GitHub enthält die Dokumentation.
+
 ## Dornröschen: nativer Work-Export und Märchenbuch-Layout geprüft (01.12.2026)
 
 - Die korrigierte Benutzerpartitur wurde in der Debian-13-Work-Umgebung mit dem offiziellen Linux-AppImage von MuseScore Studio 4.7.6 nativ als PDF exportiert. Bei fehlendem FUSE genügte die Extraktion zusammen mit `MU_QT_QPA_PLATFORM=offscreen` und `QT_QPA_PLATFORM=offscreen`. [Wiederholbarer Ablauf](ILLUSTRATED-SCORES-WORKFLOW.md#in-chatgpt-work-bestätigt-dornröschen-01122026).
