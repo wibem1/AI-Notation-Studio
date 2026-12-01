@@ -86,3 +86,11 @@ Die MSCZ-Datei ist ein ZIP-Container mit einer MSCX-Datei (Noten-XML), `META-INF
 ## Übergabehinweis
 
 Bei einem neuen Auftrag „Komposition illustrieren“ diese Datei **zuerst zusammen mit `AGENTS.md` und `PROJECT_STATE.md` lesen**. Keine der bisherigen KI-Konversationen ist die verbindliche technische Dokumentation. Bilder und konkrete Partituren sind individuelle Eingaben; das Verfahren ist wiederverwendbar. Nicht behaupten, automatische Zentrierung oder Seitenwechsel seien durch die eingecheckte CLI bereits voll implementiert.
+
+
+## Native Prüfung ohne lokale MuseScore-Installation (01.12.2026)
+
+- Fehlende lokale Installation ist kein Grund, die PDF-Sichtprüfung auszulassen. Zuerst vorhandene MuseScore-4-Laufzeit prüfen; sonst offizielles Linux-x86_64-AppImage aus https://github.com/musescore/MuseScore/releases verwenden (bewährte Referenz: v4.7.6). Bei fehlendem FUSE das AppImage extrahieren und AppRun nutzen; headless mit xvfb und QT_QPA_PLATFORM=offscreen.
+- Falls die Chat-Umgebung den Download nicht zulässt, GitHub Actions als Ausweichweg nutzen. Referenz: [bestehender nativer Workflow](https://github.com/wibem1/AI-Notation-Studio/blob/experiment/illustrated-mscz-20261113/.github/workflows/illustrated-mscz-feasibility.yml). Ubuntu-Runner, EGL/OpenGL/FUSE/xvfb und poppler-utils installieren; offizielles AppImage laden; die konkrete MSCZ mit MuseScore mittels `-o kontrollfassung.pdf eingabe.mscz` exportieren. Alle PDF-Seiten mit pdftoppm als PNG rendern und PDF, PNGs und Prüfbericht als Actions-Artefakt bereitstellen.
+- Vor Übertragung einer unveröffentlichten Partitur Repository-Sichtbarkeit und geeigneten geschützten Übertragungsweg prüfen. Keine Partitur oder Bilder ungefragt in ein öffentliches Repository einchecken. Wenn kein geeigneter Datei-Upload oder Workflow-Start verfügbar ist, ausdrücklich melden; keine erfolgreiche Prüfung behaupten.
+- Ein erfolgreicher synthetischer Test ersetzt nicht den Export des konkreten Werks. Jede Seite visuell kontrollieren; erst danach Layout freigeben. Keine lokalen Work-Dateien auf dem Benutzer-PC voraussetzen. Keine App-Version ändern, wenn ausschließlich eine Partitur geprüft oder die Anleitung ergänzt wird.
