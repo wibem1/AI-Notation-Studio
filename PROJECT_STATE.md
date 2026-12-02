@@ -1,5 +1,10 @@
 # Projektstand – AI Notation Studio
 
+## Geometrische Vektortafeln in illustrierten Klavierpartituren (02.12.2026)
+
+- In MuseScore Studio 4.7.6 sind sechs SVG-Tafeln über MD4 und Manifest in einer 72-taktigen Klavierpartitur eingebettet und nativ gespeichert worden. Der A4-PDF-Export über sechs Seiten enthält Vektorpfade. Alle Seiten wurden auf Geometrie, Lesbarkeit und Abstände zu den editierbaren Titelblöcken und Notensystemen geprüft.
+- Der Abgleich mit LilyPond und dem MusicXML-Rückexport bestätigte Noten und musikalische Anker. Die beiden nativen MuseScore-MIDI-Dateien vor und nach der Bebilderung waren bytegleich. Die konkreten Werkdateien wurden separat ausgeliefert. [Ablauf für mathematisch-abstrakte Partituren](ILLUSTRATED-SCORES-WORKFLOW.md#geometrische-vektortafeln-für-mathematisch-abstrakte-partituren-02122026)
+
 ## Die Bremer Stadtmusikanten: illustrierte Märchenbuch-Ausgabe (02.12.2026)
 
 - Sechs illustrierte A4-Seiten mit Szenenbeginn in Takt 1, 9, 17, 25, 33 und 41. Esel, Jagdhund, Katze, Hahn, Räuberhaus und Schluss am Herd erhielten eigene Motive. Je Seite links ein weich auslaufendes Aquarell und rechts editierbare Szenentexte. Darunter stehen zwei Klaviersysteme in voller Breite.
