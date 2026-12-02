@@ -6,6 +6,7 @@
 - Sechs RGBA-PNG-Montagen über MD4 und Manifest eingebettet. Alle Seiten mit MuseScore Studio 4.7.6 nativ exportiert, gerendert und visuell geprüft. Nach Entfernung der sechs Szenenrahmen und fünf Seitenumbrüche stimmt das kanonische MSCX mit dem Original überein. 48 Takte, 490 Noten, 434 Akkorde, 37 Pausen, 200 Artikulationen und 24 Dynamikzeichen. Die nativen MIDI-Exporte sind bytegleich.
 
 - Bildkorrektur für Szene IV und V: Die obere Alpha-Ausblendung erfasste Teile des Hahns. In beiden Montagen wurde rund um den Kamm weniger stark ausgeblendet und die Illustration mit mehr Platz nach oben gesetzt. Im nativen MuseScore-PDF sind beide Hähne vollständig zu sehen. Der Pixelvergleich bestätigt Änderungen ausschließlich innerhalb der beiden Illustrationen. Im MSCX änderten sich nur die beiden Bildreferenzen.
+- Bildkorrektur für Szene VI: Der obere Bildrand am Dachbalken wurde erweitert, damit Kopf und Kamm des Hahns im weichen Rand vollständig sichtbar bleiben. Nativer PDF-Export in MuseScore Studio 4.7.6 und Sichtprüfung von Seite 6 erfolgt. Der Pixelvergleich bestätigt Änderungen ausschließlich im Bildbereich dieser Seite. Im MSCX änderte sich nur die Bildreferenz der Schlussszene.
 
 ## Sieben auf einen Streich: illustrierte Märchenbuch-Ausgabe (01.12.2026)
 
