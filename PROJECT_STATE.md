@@ -1,5 +1,10 @@
 # Projektstand – AI Notation Studio
 
+## Native Partitur-Freigabe — Pilot 1.0.0 (03.12.2026)
+
+- Branch `validation/score-gate-1.0.0`: separater CLI-Gate, synthetischer CI-Test und dokumentierter Freigabevertrag. App unverändert. **UNGETESTET bis belegter CI-Erfolg**. Öffentliche CI nur mit synthetischen Daten; geschützter Transport konkreter Werke noch offen. Nächster Schritt: CI-Ergebnis prüfen, dann geschützten End-to-End-Test einschließlich Sichtprüfung durchführen. Keine Freigabe aus einem synthetischen Test ableiten.
+
+
 ## Geometrische Vektortafeln in illustrierten Klavierpartituren (02.12.2026)
 
 - In MuseScore Studio 4.7.6 sind sechs SVG-Tafeln über MD4 und Manifest in einer 72-taktigen Klavierpartitur eingebettet und nativ gespeichert worden. Der A4-PDF-Export über sechs Seiten enthält Vektorpfade. Alle Seiten wurden auf Geometrie, Lesbarkeit und Abstände zu den editierbaren Titelblöcken und Notensystemen geprüft.
