@@ -1,0 +1,43 @@
+name: Native score gate 1.0.0
+on:
+  pull_request:
+    paths:
+      - 'score-gate/**'
+      - '.github/workflows/native-score-gate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y libfuse2t64 libegl1 libopengl0 libgl1 poppler-utils
+      - name: Fetch pinned native engine
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          req=urllib.request.Request('https://api.github.com/repos/musescore/MuseScore/releases/tags/v4.7.6',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'score-gate','Accept':'application/vnd.github+json'})
+          assets=json.load(urllib.request.urlopen(req))['assets']
+          matches=[a for a in assets if a['name'].endswith('.AppImage') and ('x86_64' in a['name'] or 'x64' in a['name'])]
+          assert len(matches)==1
+          urllib.request.urlretrieve(matches[0]['browser_download_url'],'/tmp/musescore.AppImage')
+          PY
+          chmod +x /tmp/musescore.AppImage
+          cd /tmp
+          ./musescore.AppImage --appimage-extract >/dev/null
+      - name: Test native gate and negative cases
+        run: |
+          python3 score-gate/gate.py self-test /tmp/squashfs-root/AppRun "$RUNNER_TEMP/score-gate"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-score-gate-proof
+          path: ${{ runner.temp }}/score-gate/
+          if-no-files-found: warn
+          retention-days: 7
