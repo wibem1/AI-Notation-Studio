@@ -10,3 +10,5 @@
 7. Bei Aufträgen zu **illustrierten Partituren** zusätzlich [ILLUSTRATED-SCORES-WORKFLOW.md](ILLUSTRATED-SCORES-WORKFLOW.md) vollständig lesen. Für den bestätigten Märchenbuch-Stil: **jede Szene auf neuer Seite; großes Bild mit weichen Rändern links, zurückhaltende typografische Gestaltung rechts und echte Notensysteme in voller Breite darunter**. Die frühere Zentrierung ist nur eine alternative Bildanordnung. Pflicht: Ergebnis als echtes MuseScore-PDF visuell prüfen; die generische Layoutautomatisierung ist noch experimentell.
 
 8. Bei fehlender lokaler MuseScore-Laufzeit den in ILLUSTRATED-SCORES-WORKFLOW.md dokumentierten AppImage-/GitHub-Actions-Ausweichweg prüfen. Ohne konkreten nativen PDF-Export und Sichtkontrolle keine Layoutfreigabe behaupten.
+
+9. **Alle echten MuseScore-Partituraufträge (auch ohne Illustrationen):** geschützte Verarbeitung über [MuseScore-Processing](https://github.com/wibem1/MuseScore-Processing), dort AGENTS.md und PROJECT_STATE.md lesen. AI-Notation-Studio bleibt öffentlich für die Updatefunktion. Keine unveröffentlichten Werkdaten in diesem Repository. Native Prüfung und visuelle Kontrolle vor Freigabe bleiben Pflicht.
