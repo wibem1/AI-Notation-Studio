@@ -6,6 +6,10 @@ Stand: 15.11.2026. Gilt für direkte Änderungen an nativen MuseScore-Partituren
 
 Eine `.mscz` ist ein ZIP-Container. Die eigentlichen Noten und Ausdruckszeichen stehen in der enthaltenen `.mscx`; Änderungen an dieser XML-Datei müssen die dort verwendete Version und Elementstruktur einhalten.
 
+### Instrumentennamen
+
+- Instrumentennamen werden im ersten Notensystem ausgeschrieben. Ab dem zweiten System bleiben die Instrumentenbezeichnungen leer, auch nach Seitenumbrüchen. Bei der PDF-Sichtprüfung alle Folgesysteme auf verbliebene Instrumentenkürzel kontrollieren.
+
 ### Dynamikzeichen
 
 - Ein Dynamikzeichen wie `f`, `mp` oder `ff` gehört innerhalb des passenden `<Staff><Measure><voice>` zur musikalischen Position, üblicherweise vor dem ersten Ereignis am betreffenden Einsatz.
